@@ -8,7 +8,7 @@ let package = Package(
     .library(name: "VideoEditorSDK", targets: ["VideoEditorSDK"]),
   ],
   dependencies: [
-    .package(url: "https://github.com/imgly/imglykit-sp.git", exact: "11.10.6")
+    .package(url: "https://github.com/imgly/imglykit-sp.git", exact: "11.10.7")
   ],
   targets: [
     .target(
